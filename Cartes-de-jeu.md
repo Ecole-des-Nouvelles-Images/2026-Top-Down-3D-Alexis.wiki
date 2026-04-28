@@ -1,0 +1,1 @@
+Plusieurs cartes seront disponibles à jouer avec leurs spécificités (trous, pics de glace, etc...).
