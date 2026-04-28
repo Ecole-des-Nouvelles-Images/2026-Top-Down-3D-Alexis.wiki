@@ -3,3 +3,4 @@
 1. [Mécaniques du jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Top-Down-3D-Alexis/wiki/M%C3%A9caniques-du-jeu)
 1. [Contrôles](https://github.com/Ecole-des-Nouvelles-Images/2026-Top-Down-3D-Alexis/wiki/Contr%C3%B4les)
 1. [Caméra](https://github.com/Ecole-des-Nouvelles-Images/2026-Top-Down-3D-Alexis/wiki/Cam%C3%A9ra)
+1. [Boucle de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Top-Down-3D-Alexis/wiki/Boucle-de-jeu)
