@@ -18,10 +18,19 @@ Retour dans les UI et glissade en jeu du joueur
 
 ***
 
-### Shoulder droit et Trigger Droit
-Attaque bras droit ou Grab bras droit si la touche est maintenue
+### Shoulder droit
+Attaque bras droit
 
 ***
 
-### Shoulder gauche et Trigger gauche
-Attaque bras gauche ou Grab bras gauche si la touche est maintenue
+### Shoulder gauche
+Attaque bras gauche
+***
+
+### Trigger Droit
+Grab bras droit tant que la touche est maintenue
+
+***
+
+### Trigger gauche
+Grab bras gauche tant que la touche est maintenue
